@@ -329,8 +329,8 @@ Result: Save 80% on hosting costs
 - 🔗 [Zapier](https://zapier.com/)
 
 ### Learning Resources
-- 📺 [n8n Tutorials](https://www.youtube.com/c/n8nchannel)
-- 📺 [Make.com Academy](https://www.make.com/en/academy)
+- 📺 [n8n Tutorials](https://docs.n8n.io/learning-path/)
+- 📺 [Make.com Academy](https://academy.make.com)
 - 📺 [Zapier Automation Experts](https://zapier.com/learn/)
 
 ### Communities
